@@ -1,6 +1,3 @@
-# =========================
-# app.py — Hybrid RAG Chatbot (Groq)
-# =========================
 
 import os
 import tempfile
@@ -9,7 +6,7 @@ from pathlib import Path
 import streamlit as st
 from dotenv import load_dotenv
 
-# ---------- Load .env ----------
+# ---------- Loading .env ----------
 env_path = Path(__file__).parent / ".env"
 load_dotenv(dotenv_path=env_path)
 
